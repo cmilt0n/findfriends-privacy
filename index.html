@@ -2,22 +2,91 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="refresh" content="0; url=privacy.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FindFriends — Privacy Policy</title>
   <style>
+    :root {
+      color-scheme: dark;
+    }
     body {
       margin: 0;
-      padding: 48px 20px;
-      font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      padding: 32px 20px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
       background: #07080c;
       color: #f3f4f6;
-      text-align: center;
+      line-height: 1.65;
     }
-    a { color: #22d3ee; }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.25rem;
+      color: #22d3ee;
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin-top: 2rem;
+      color: #ffffff;
+    }
+    p, li {
+      color: #d1d5db;
+    }
+    .updated {
+      color: #9ca3af;
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+    }
+    .card {
+      background: #12151e;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 1.25rem 0;
+    }
+    a {
+      color: #22d3ee;
+    }
   </style>
 </head>
 <body>
-  <p>Redirecting to the <a href="privacy.html">FindFriends Privacy Policy</a>…</p>
+  <main>
+    <h1>FindFriends Privacy Policy</h1>
+    <p class="updated">Last updated: December 28, 2026</p>
+
+    <div class="card">
+      <strong>Short version:</strong> FindFriends works completely offline. We have no servers, no user accounts, no ads, and no analytics. Your location, name, and messages never leave your group of nearby devices.
+    </div>
+
+    <h2>Information Stored on Your Device</h2>
+    <p>FindFriends stores the following data strictly on your device using local app storage so the app works across launches without internet access:</p>
+    <ul>
+      <li>Your chosen display name and avatar color</li>
+      <li>Your current group name and 6-character join code</li>
+      <li>Last-known locations, battery levels, and meetup pins shared by members of your group</li>
+      <li>Recent group chat messages (up to the 200 most recent messages)</li>
+      <li>App preferences (distance units, battery mode, demo mode)</li>
+    </ul>
+    <p>Leaving a group or clearing cached locations deletes group member data, pins, and chat messages from your device.</p>
+
+    <h2>Peer-to-Peer Sharing (No Servers)</h2>
+    <p>When you join a group, your device communicates directly with nearby group members over Apple's peer-to-peer Wi-Fi and Bluetooth (<code>MultipeerConnectivity</code>) and, on supported devices, Ultra Wideband (<code>NearbyInteraction</code>). All group packets are encrypted with AES-GCM using a key derived from your group's shared code.</p>
+    <p>We do not operate any backend servers and never receive, collect, store, sell, or share your data.</p>
+
+    <h2>Device Permissions</h2>
+    <ul>
+      <li><strong>Location &amp; Compass:</strong> Used to read satellite GPS (works offline) and compute direction/distance toward friends and meetup pins.</li>
+      <li><strong>Local Network &amp; Bluetooth:</strong> Used to discover and connect directly to nearby group members without internet access.</li>
+      <li><strong>Nearby Interaction (Ultra Wideband):</strong> Used on supported iPhones for short-range precision distance and direction.</li>
+      <li><strong>Camera:</strong> Used solely to scan another member's offline group QR code. No photos or video are recorded or stored.</li>
+    </ul>
+
+    <h2>Children's Privacy &amp; Tracking</h2>
+    <p>FindFriends contains no third-party SDKs, no advertising, and no cross-app tracking.</p>
+
+    <h2>Contact</h2>
+    <p>If you have questions about this privacy policy, contact: <a href="mailto:findfriends.everyone323@passinbox.com">findfriends.everyone323@passinbox.com</a></p>
+  </main>
 </body>
 </html>
